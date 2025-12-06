@@ -11,8 +11,8 @@ test = """3-5
 32
 """
 with open('Day5_text', 'r') as file:
-    content = file.read()
-    text = content
+    text = file.read()
+
 
 def remove_dups(list):
     start = [list[0]]

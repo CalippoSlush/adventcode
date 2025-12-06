@@ -1,18 +1,10 @@
-with open('Day4_text_test', 'r') as file:
-    content = file.read()
-    test = content.replace("\n", "")
-with open('Day4_text', 'r') as file:
-    content = file.read()
-    input = content.replace("\n", "")
-test = list(test)
-input = list(input)
-xxx = test.copy()
-yyy = input.copy()
-def part1(test,size):
+def part1(input, size):
+    input = input.replace("\n", "")
+    input = list(input)
     check = 0
-    for i in range(len(test)):
+    for i in range(len(input)):
         total = 0
-        if test[i]=="@":
+        if input[i]== "@":
             if i % size == 0:
                 index_check = [-size, -size + 1, 1, size, size + 1]
             elif i % size == size - 1:
@@ -21,19 +13,19 @@ def part1(test,size):
                 index_check = [-size - 1, -size, -size + 1, -1, 1, size - 1, size, size + 1]
             for j in index_check:
                 ID = i + j
-                if ID < 0 or ID >= len(test):
+                if ID < 0 or ID >= len(input):
                     continue
-                if test[ID] == "@":
+                if input[ID] == "@":
                     total += 1
             if total < 4:
                 check += 1
     return check
 
-def find_removes(test,size):
+def find_removes(input, size):
     remove =[]
-    for i in range(len(test)):
+    for i in range(len(input)):
         total = 0
-        if test[i] == "@":
+        if input[i] == "@":
             if i % size == 0:
                 index_check = [-size, -size + 1, 1, size, size + 1]
             elif i % size == size - 1:
@@ -42,35 +34,46 @@ def find_removes(test,size):
                 index_check = [-size - 1, -size, -size + 1, -1, 1, size - 1, size, size + 1]
             for j in index_check:
                 ID = i + j
-                if ID < 0 or ID >= len(test):
+                if ID < 0 or ID >= len(input):
                     continue
-                if test[ID] == "@":
+                if input[ID] == "@":
                     total += 1
             if total < 4:
 
                 remove.append(i)
     return remove
-def removed(test,index):
+def removed(input, index):
     for i in index:
-        test[i]= "."
-    return test
-def part2(test,size):
-    can_rem = find_removes(test, size)
+        input[i]= "."
+    return input
+def part2(input, size):
+    input = input.replace("\n", "")
+    input = list(input)
+    can_rem = find_removes(input, size)
     total = 0
     while len(can_rem)>0:
-        can_rem = find_removes(test,size)
+        can_rem = find_removes(input, size)
         total+= len(can_rem)
-        test = removed(test,can_rem)
+        input = removed(input, can_rem)
     return total
-def recursive_part2(test,size):
-    can_rem = find_removes(test,size)
+def recursive_part2(input, size):
+    can_rem = find_removes(input, size)
     if len(can_rem)==0:
         return 0
-    return len(can_rem)+recursive_part2(removed(test,can_rem),size)
+    return len(can_rem)+recursive_part2(removed(input, can_rem), size)
+
+with open('Day4_text_test', 'r') as file:
+    test = file.read()
+with open('Day4_text', 'r') as file:
+    text = file.read()
 print("Part 1 Test : ",part1(test,10))
-print("Part 1      : ",part1(input,135))
+print("Part 1      : ",part1(text,135))
 print("Part 2 Test : ",part2(test,10))
-print("Part 2      : ",part2(input,135))
-print("Recursive Part 2 Test : ",recursive_part2(xxx,10))
-print("Recursive Part 2      : ",recursive_part2(yyy,135))
+print("Part 2      : ",part2(text,135))
+content1 = test.replace("\n", "")
+content1= list(content1)
+content2 = text.replace("\n", "")
+content2= list(content2)
+print("Recursive Part 2 Test : ",recursive_part2(content1,10))
+print("Recursive Part 2      : ",recursive_part2(content2,135))
 
