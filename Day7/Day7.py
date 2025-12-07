@@ -35,7 +35,7 @@ def part2(input):
             total_incoming = 0
 
             parent_char, parent_count = tuple_lines[line - 1][i]
-            if parent_char in ["|", "."]:
+            if parent_char in ["|"]:
                 total_incoming += parent_count
 
             if i > 0:
@@ -49,6 +49,8 @@ def part2(input):
                     total_incoming += right_count
 
             if total_incoming > 0:
+                if current_char == ".":
+                    current_char = "|"
                 tuple_lines[line][i] = (current_char, total_incoming)
     sum = 0
     for i in tuple_lines[-1]:
