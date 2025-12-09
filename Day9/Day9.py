@@ -41,20 +41,20 @@ def is_on_out_line(x, y, vertices):
             if min(p1x, p2x) <= x <= max(p1x, p2x):
                 return True
     return False
-def wall_intersects_rectangle(rx1, rx2, ry1, ry2, vertices):
+def wall_intersects_rectangle(x1, x2, y1, y2, vertices):
     n = len(vertices)
     for i in range(len(vertices)):
         px1, py1 = vertices[i]
         px2, py2 = vertices[(i + 1) % n]
         # Vertical Wall
         if px1 == px2:
-            if rx1 < px1 < rx2:
-                if max(ry1, min(py1, py2)) < min(ry2, max(py1, py2)):
+            if x1 < px1 < x2:
+                if max(y1, min(py1, py2)) < min(y2, max(py1, py2)):
                     return True
         # Horizontal Wall
         elif py1 == py2:
-            if ry1 < py1 < ry2:
-                if max(rx1, min(px1, px2)) < min(rx2, max(px1, px2)):
+            if y1 < py1 < y2:
+                if max(x1, min(px1, px2)) < min(x2, max(px1, px2)):
                     return True
     return False
 def part2(input_data):
