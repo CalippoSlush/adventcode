@@ -2,8 +2,7 @@ from utils import read_input
 content = read_input()
 list_batteries = content.split()
 print(list_batteries)
-test = """987654321111111,811111111111119,234234234234278,818181911112111"""
-test = test.split(",")
+test = read_input('test.txt').split(",")
 def find_max_1(batterie):
     maximum = 0
     max_index = 0
