@@ -115,7 +115,7 @@ def part2(input_data):
     return None
 with open('Day8_text_test', 'r') as file:
     test = file.read()
-with open('Day8_text', 'r') as file:
+with open('input.txt', 'r') as file:
     text = file.read()
 print("Part 1 Test : ",part1(test,10))
 print("Part 1      : ",part1(text,1000))

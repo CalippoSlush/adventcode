@@ -58,7 +58,7 @@ def part2(input):
     return sum
 with open('Day7_text_test', 'r') as file:
     test = file.read()
-with open('Day7_text', 'r') as file:
+with open('input.txt', 'r') as file:
     text = file.read()
 print("Part 1 Test : ",part1(test))
 print("Part 1      : ",part1(text))

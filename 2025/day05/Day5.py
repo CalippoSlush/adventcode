@@ -10,7 +10,7 @@ test = """3-5
 17
 32
 """
-with open('Day5_text', 'r') as file:
+with open('input.txt', 'r') as file:
     text = file.read()
 
 

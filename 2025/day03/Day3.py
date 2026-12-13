@@ -1,4 +1,4 @@
-with open('Day3_text', 'r') as file:
+with open('input.txt', 'r') as file:
     content = file.read()
     list_batteries = content.split()
 print(list_batteries)

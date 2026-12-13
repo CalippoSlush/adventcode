@@ -95,7 +95,7 @@ def part2(input_data):
         if valid_corners:
             return area
     return None
-with open('Day9_text', 'r') as file:
+with open('input.txt', 'r') as file:
     text = file.read()
 
 print("Part 1      : ",part1(text))

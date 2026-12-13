@@ -64,7 +64,7 @@ def recursive_part2(input, size):
 
 with open('Day4_text_test', 'r') as file:
     test = file.read()
-with open('Day4_text', 'r') as file:
+with open('input.txt', 'r') as file:
     text = file.read()
 print("Part 1 Test : ",part1(test,10))
 print("Part 1      : ",part1(text,135))

@@ -35,7 +35,7 @@ def dial_unlock_2(instructions,start):
                 times = times + 1
 
     return times
-with open('Day1_text', 'r') as file:
+with open('input.txt', 'r') as file:
     content = file.read()
     list_rotations = content.split()
 start_point = 50

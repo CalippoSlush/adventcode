@@ -1,4 +1,4 @@
-with open('Day6_text', 'r') as file:
+with open('input.txt', 'r') as file:
     text = file.read()
 test = """123 328  51 64 
  45 64  387 23 
