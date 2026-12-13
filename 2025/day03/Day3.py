@@ -1,6 +1,6 @@
-with open('input.txt', 'r') as file:
-    content = file.read()
-    list_batteries = content.split()
+from utils import read_input
+content = read_input()
+list_batteries = content.split()
 print(list_batteries)
 test = """987654321111111,811111111111119,234234234234278,818181911112111"""
 test = test.split(",")

@@ -1,3 +1,5 @@
+from utils import read_input
+
 def calculate_distance(point1, point2):
     x1 = point1[0]
     y1 = point1[1]
@@ -113,10 +115,8 @@ def part2(input_data):
                 circuits.pop()
                 break
     return None
-with open('Day8_text_test', 'r') as file:
-    test = file.read()
-with open('input.txt', 'r') as file:
-    text = file.read()
+test = read_input('Day8_text_test')
+text = read_input()
 print("Part 1 Test : ",part1(test,10))
 print("Part 1      : ",part1(text,1000))
 print("Part 2 Test : ",part2(test))

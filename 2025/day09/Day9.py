@@ -1,3 +1,5 @@
+from utils import read_input
+
 def calculate_area(point1, point2):
     width = abs(point1[0] - point2[0]) + 1
     height = abs(point1[1] - point2[1]) + 1
@@ -95,8 +97,7 @@ def part2(input_data):
         if valid_corners:
             return area
     return None
-with open('input.txt', 'r') as file:
-    text = file.read()
+text = read_input()
 
 print("Part 1      : ",part1(text))
 print("Part 2      : ",part2(text))

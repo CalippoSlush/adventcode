@@ -1,3 +1,5 @@
+from utils import read_input
+
 def dial_unlock_1(instructions,start_point):
     times = 0
     for i in instructions:
@@ -35,9 +37,8 @@ def dial_unlock_2(instructions,start):
                 times = times + 1
 
     return times
-with open('input.txt', 'r') as file:
-    content = file.read()
-    list_rotations = content.split()
+content = read_input()
+list_rotations = content.split()
 start_point = 50
 print("Part 1 : ",dial_unlock_1(list_rotations,start_point))
 print("Part 2 : ",dial_unlock_2(list_rotations,start_point))

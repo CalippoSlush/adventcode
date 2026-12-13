@@ -1,3 +1,5 @@
+from utils import read_input
+
 def part1(input):
     lines = input.split('\n')
     S_position = lines[0].find('S')
@@ -56,10 +58,8 @@ def part2(input):
     for i in tuple_lines[-1]:
         sum += i[1]
     return sum
-with open('Day7_text_test', 'r') as file:
-    test = file.read()
-with open('input.txt', 'r') as file:
-    text = file.read()
+test = read_input('Day7_text_test')
+text = read_input()
 print("Part 1 Test : ",part1(test))
 print("Part 1      : ",part1(text))
 print("Part 2 Test : ",part2(test))

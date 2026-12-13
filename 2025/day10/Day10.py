@@ -1,5 +1,5 @@
-with open('input.txt', 'r') as file:
-    text = file.read()
+from utils import read_input
+text = read_input()
 def combination(buttons, n):
     if n == 0:
         return [[]]

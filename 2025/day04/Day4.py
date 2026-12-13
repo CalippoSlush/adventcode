@@ -1,3 +1,5 @@
+from utils import read_input
+
 def part1(input, size):
     input = input.replace("\n", "")
     input = list(input)
@@ -62,10 +64,8 @@ def recursive_part2(input, size):
         return 0
     return len(can_rem)+recursive_part2(removed(input, can_rem), size)
 
-with open('Day4_text_test', 'r') as file:
-    test = file.read()
-with open('input.txt', 'r') as file:
-    text = file.read()
+test = read_input('test.txt')
+text = read_input()
 print("Part 1 Test : ",part1(test,10))
 print("Part 1      : ",part1(text,135))
 print("Part 2 Test : ",part2(test,10))
