@@ -34,6 +34,5 @@ def part2(nums):
     return result
 
 
-freq_map = part1(numbers)
-print("Part 1 (frequency map):", freq_map)
-print("Part 2 (similarity score):", part2(numbers))
+print("Part 1 :", part1(numbers))
+print("Part 2 :", part2(numbers))
