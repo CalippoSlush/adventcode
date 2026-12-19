@@ -27,9 +27,14 @@ My solutions to [Advent of Code](https://adventofcode.com/) puzzles.
  
 | Day | Puzzle | Part 1 | Part 2 | Solution |
 |:---:|--------|:------:|:------:|----------|
-| 01 | [Day 1](https://adventofcode.com/2026/day/1) | ⬜ | ⬜ | — |
+| 01 | [Day 1](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ |  [`2026/day01`](2026/day01)  |
+| 02 | [Day 2](https://adventofcode.com/2026/day/2) | ⭐ | ⭐ |  [`2026/day02`](2026/day02)  |
+| 03 | [Day 3](https://adventofcode.com/2026/day/3) | ⭐ | ⭐ |  [`2026/day03`](2026/day03)  |
+| 04 | [Day 4](https://adventofcode.com/2026/day/4) | ⬜ | ⬜ | —  |
+| 05 | [Day 5](https://adventofcode.com/2026/day/5) | ⬜ | ⬜ | — |
+
  
-**Total: 0 ⭐** — just getting started!
+**Total: 6 ⭐** — just getting started!
  
 > ⭐ = solved · ⬜ = not solved yet
  
